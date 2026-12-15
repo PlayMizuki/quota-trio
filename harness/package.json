@@ -1,0 +1,7 @@
+{
+  "name": "dsh-profile-quota-trio",
+  "private": true,
+  "type": "module",
+  "dependencies": {},
+  "dsh": {"profile": {"bundles": []}}
+}

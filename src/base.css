@@ -1,0 +1,134 @@
+:root {
+  color-scheme: light;
+  --surface: #f3f5f9;
+  --card: #fff;
+  --line: #dce1ea;
+  --ink: #172135;
+  --muted: #58667b;
+  --ghost: #e8edf4;
+  --hover: #e3e9f2;
+  --c0: #007e6a;
+  --c1: #bb5027;
+  --c2: #525fd2;
+  --warning: #b84825;
+  --shadow: #13284213;
+  font:
+    13px/1.35 'Segoe UI Variable',
+    'Segoe UI',
+    'Microsoft YaHei UI',
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+  user-select: none;
+  -webkit-font-smoothing: antialiased;
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --surface: #131922;
+  --card: #1d2634;
+  --line: #343f50;
+  --ink: #f3f6fd;
+  --muted: #aab8cd;
+  --ghost: #303c4e;
+  --hover: #303c4e;
+  --c0: #51dfc2;
+  --c1: #ff9e74;
+  --c2: #a4aaff;
+  --warning: #ffac73;
+  --shadow: #0003;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+    --surface: #131922;
+    --card: #1d2634;
+    --line: #343f50;
+    --ink: #f3f6fd;
+    --muted: #aab8cd;
+    --ghost: #303c4e;
+    --hover: #303c4e;
+    --c0: #51dfc2;
+    --c1: #ff9e74;
+    --c2: #a4aaff;
+    --warning: #ffac73;
+    --shadow: #0003;
+  }
+}
+:root {
+  --c3: #1765c9;
+}
+:root[data-theme='dark'] {
+  --c3: #74b9ff;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --c3: #74b9ff;
+  }
+}
+.p0 {
+  --accent: var(--c0);
+}
+.p1 {
+  --accent: var(--c1);
+}
+.p2 {
+  --accent: var(--c2);
+}
+.p3 {
+  --accent: var(--c3);
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: transparent;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+button {
+  border: 0;
+  background: none;
+  cursor: pointer;
+  padding: 0;
+  transition:
+    background 0.16s,
+    box-shadow 0.16s;
+}
+button:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+button:focus-visible,
+select:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--c2);
+  outline-offset: -2px;
+}
+svg {
+  display: block;
+  width: 18px;
+  height: 18px;
+  flex: none;
+  pointer-events: none;
+}
+.mark {
+  color: var(--accent);
+}
+[data-motion='false'] * {
+  animation: none !important;
+  transition: none !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

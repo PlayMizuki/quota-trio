@@ -1,0 +1,12 @@
+# Local read-only balance probe. No chat driver, model, tools or network listener.
+- insert:
+    - id: credentials
+      name: '@deepseek-ai/dsh-credentials-local'
+    - id: authorization
+      name: '@deepseek-ai/dsh-authorization'
+    - id: deepseek-account
+      name: '@deepseek-ai/dsh-deepseek-account'
+      config:
+        balanceTimeoutMs: 12000
+    - id: quota-trio-wallet
+      name: './wallet.mjs'

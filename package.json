@@ -1,0 +1,29 @@
+{
+  "name": "quota-trio",
+  "type": "module",
+  "version": "1.3.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "tauri": "tauri",
+    "test": "node --test tests/harness.test.mjs",
+    "test:ui": "npm run build && node tests/ui.mjs",
+    "format": "prettier --write \"src/**/*.{css,ts}\" \"tests/*.mjs\" \"harness/*.mjs\" \"*.html\" \"vite.config.ts\""
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.0.0",
+    "@tauri-apps/plugin-autostart": "^2.0.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.0.0",
+    "playwright": "1.63.0",
+    "prettier": "3.10.3",
+    "typescript": "^5.4.0",
+    "vite": "8.4.3"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}
